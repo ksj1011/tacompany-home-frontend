@@ -140,7 +140,7 @@ const Portfolio = () => {
     };
 
     fetch(
-      'https://www.googleapis.com/youtube/v3/search?part=snippet&maxResults=15&type=video&channelId=UCW9df_tUT12yxsKQaJJKxFQ&key=AIzaSyCcJBMZ-0ObwfzrhEnvdWxLzOoXrAdUp10&order=date',
+      'https://www.googleapis.com/youtube/v3/search?part=snippet&maxResults=15&type=video&channelId=UCxZg5WfNu6zUGVkxUhoOJJw&key=AIzaSyCcJBMZ-0ObwfzrhEnvdWxLzOoXrAdUp10&order=date',
       requestOptions,
     )
       .then((response) => response.json())
@@ -174,7 +174,7 @@ const Portfolio = () => {
         ))}
       </S.List>
       <S.ButtonWrapper>
-        <a href="https://www.youtube.com/@nidnt19" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.youtube.com/channel/UCxZg5WfNu6zUGVkxUhoOJJw" target="_blank" rel="noopener noreferrer">
           <Button fill="outline">더보기</Button>
         </a>
       </S.ButtonWrapper>
